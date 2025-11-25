@@ -1,0 +1,12 @@
+2025-11-25 23:09:44,942 - tts_edge - INFO - FFmpeg found at: C:\Users\marut\updated_video_generator\ffmpeg\bin\ffmpeg.exe
+2025-11-25 23:09:44,943 - video_builder - INFO - FFmpeg found at: C:\Users\marut\updated_video_generator\ffmpeg\bin\ffmpeg.exe
+2025-11-25 23:09:45,237 - __main__ - INFO - Google Sheets integration initialized
+2025-11-25 23:09:45,238 - __main__ - INFO - Starting YouTube Shorts Automation with Google Sheets
+2025-11-25 23:09:48,771 - sheets_helper - INFO - Found 10 pending tasks
+2025-11-25 23:09:48,772 - __main__ - ERROR - Automation failed: name 'sheet_url' is not defined
+2025-11-25 23:09:48,780 - __main__ - ERROR - Traceback (most recent call last):
+  File "C:\Users\marut\updated_video_generator\main.py", line 237, in run_with_sheets
+    self.sheets.mark_in_progress(sheet_url, row_number, used_api)
+                                 ^^^^^^^^^
+NameError: name 'sheet_url' is not defined. Did you mean: 'self.sheet_url'?
+

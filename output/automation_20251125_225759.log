@@ -1,0 +1,7 @@
+2025-11-25 22:57:59,277 - tts_edge - INFO - FFmpeg found at: C:\Users\marut\updated_video_generator\ffmpeg\bin\ffmpeg.exe
+2025-11-25 22:57:59,277 - video_builder - INFO - FFmpeg found at: C:\Users\marut\updated_video_generator\ffmpeg\bin\ffmpeg.exe
+2025-11-25 22:57:59,599 - __main__ - INFO - Google Sheets integration initialized
+2025-11-25 22:57:59,600 - __main__ - INFO - Starting YouTube Shorts Automation with Google Sheets
+2025-11-25 22:58:03,007 - sheets_helper - ERROR - Failed to get pending tasks: input_queue
+2025-11-25 22:58:03,008 - __main__ - INFO - Found 0 pending tasks
+2025-11-25 22:58:03,016 - __main__ - INFO - No pending tasks found

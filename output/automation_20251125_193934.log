@@ -1,0 +1,23 @@
+2025-11-25 19:39:34,907 - __main__ - INFO - Starting YouTube Shorts Automation in DEMO MODE
+2025-11-25 19:39:36,699 - api_fetcher - INFO - Successfully fetched quote from zenquotes
+2025-11-25 19:39:36,700 - __main__ - INFO - Processing task demo_001
+2025-11-25 19:39:36,700 - __main__ - INFO - Using quote: You are the average of the five people you spend m...
+2025-11-25 19:39:36,700 - __main__ - INFO - Generating TTS audio...
+2025-11-25 19:39:40,182 - tts_edge - WARNING - MP3 to WAV conversion failed, using original: [WinError 2] The system cannot find the file specified
+2025-11-25 19:39:40,183 - __main__ - INFO - Fetching images...
+2025-11-25 19:39:41,751 - __main__ - INFO - Acquired 1 images
+2025-11-25 19:39:41,752 - __main__ - INFO - Processing audio...
+2025-11-25 19:39:41,757 - tts_edge - ERROR - Failed to get audio duration: [WinError 2] The system cannot find the file specified
+2025-11-25 19:39:41,768 - video_builder - ERROR - Audio looping failed: [WinError 2] The system cannot find the file specified
+2025-11-25 19:39:41,768 - video_builder - WARNING - Advanced audio mixing failed, using simple mix: [WinError 2] The system cannot find the file specified
+2025-11-25 19:39:41,800 - video_builder - ERROR - Simple audio mixing failed: [WinError 2] The system cannot find the file specified
+2025-11-25 19:39:41,801 - video_builder - ERROR - Audio processing failed: [WinError 2] The system cannot find the file specified
+2025-11-25 19:39:41,802 - __main__ - WARNING - Audio processing had issues, continuing with basic audio
+2025-11-25 19:39:41,802 - __main__ - INFO - Creating video...
+2025-11-25 19:39:41,887 - video_builder - ERROR - Image sequence creation failed: [WinError 2] The system cannot find the file specified
+2025-11-25 19:39:41,887 - video_builder - ERROR - Video creation failed: [WinError 2] The system cannot find the file specified
+2025-11-25 19:39:41,915 - __main__ - ERROR - Traceback (most recent call last):
+  File "C:\Users\marut\updated_video_generator\main.py", line 140, in process_task
+    raise Exception("Video creation failed")
+Exception: Video creation failed
+

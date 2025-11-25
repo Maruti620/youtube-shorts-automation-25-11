@@ -1,0 +1,12 @@
+2025-11-25 23:10:10,527 - tts_edge - INFO - FFmpeg found at: C:\Users\marut\updated_video_generator\ffmpeg\bin\ffmpeg.exe
+2025-11-25 23:10:10,528 - video_builder - INFO - FFmpeg found at: C:\Users\marut\updated_video_generator\ffmpeg\bin\ffmpeg.exe
+2025-11-25 23:10:10,850 - __main__ - INFO - Google Sheets integration initialized
+2025-11-25 23:10:10,851 - __main__ - INFO - Starting YouTube Shorts Automation with Google Sheets
+2025-11-25 23:10:14,270 - sheets_helper - INFO - Found 10 pending tasks
+2025-11-25 23:10:14,270 - __main__ - ERROR - Automation failed: name 'row_number' is not defined
+2025-11-25 23:10:14,282 - __main__ - ERROR - Traceback (most recent call last):
+  File "C:\Users\marut\updated_video_generator\main.py", line 237, in run_with_sheets
+    self.sheets.mark_in_progress(self.sheet_url, row_number, used_api)
+                                                 ^^^^^^^^^^
+NameError: name 'row_number' is not defined
+
